@@ -1,0 +1,14 @@
+.cse1{
+    height: 150px;
+    width: 150px;
+    background-color: aqua;
+    border-radius: 30px;
+    margin-left: 100px;
+    margin-top: 50px;
+    transition-property: background-color,transform;
+    transition-duration: 2s;
+}
+.cse1:hover{
+    background-color: blue;
+    transform: rotate(180deg);
+}
